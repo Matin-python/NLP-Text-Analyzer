@@ -1,6 +1,6 @@
-# use language processing
+# NLP Text Analyzer
 
-how to use NLTK to process language
+A Python-based Natural Language Processing (NLP) project using NLTK to analyze and process English text. This project demonstrates fundamental NLP techniques, including sentence and word tokenization, stopword removal, part-of-speech tagging, stemming, lemmatization, word frequency analysis, and text statistics.
 
 
 

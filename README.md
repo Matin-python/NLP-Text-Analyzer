@@ -11,6 +11,19 @@ This project provides a practical introduction to NLP by applying several text-p
 The project is implemented in a Jupyter Notebook, with each processing step explained and demonstrated using Python.
 
 
+## Features
+
+- **Sentence Tokenization:** Split a paragraph into individual sentences.
+- **Word Tokenization:** Divide sentences into individual words and punctuation tokens.
+- **Stopword Removal:** Remove common English words that may be less useful for text analysis.
+- **Part-of-Speech Tagging:** Identify grammatical categories such as nouns, verbs, adjectives, and adverbs.
+- **Stemming:** Reduce words to their root-like forms using the Porter Stemmer.
+- **Lemmatization:** Convert words into their dictionary forms using WordNet.
+- **Word Frequency Analysis:** Identify and count the most frequently occurring words.
+- **Text Statistics:** Calculate the number of sentences, tokens, filtered words, and unique words.
+- **Vocabulary Richness:** Calculate the ratio of unique words to filtered words.
+
+
 
 ## Contributing
 

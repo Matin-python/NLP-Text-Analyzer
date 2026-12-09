@@ -32,6 +32,19 @@ The project is implemented in a Jupyter Notebook, with each processing step expl
 - **Jupyter Notebook** – Interactive environment for developing and demonstrating the project.
 
 
+## How It Works
+
+The text analysis pipeline follows these steps:
+
+1. Load the input text.
+2. Split the text into sentences.
+3. Tokenize the text into words.
+4. Remove punctuation and English stopwords for selected analysis steps.
+5. Apply part-of-speech tagging.
+6. Perform stemming and lemmatization.
+7. Calculate word frequencies.
+8. Generate text statistics and vocabulary richness.
+
 
 
 ## Contributing

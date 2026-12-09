@@ -24,6 +24,15 @@ The project is implemented in a Jupyter Notebook, with each processing step expl
 - **Vocabulary Richness:** Calculate the ratio of unique words to filtered words.
 
 
+## Technologies Used
+
+- **Python** – Main programming language.
+- **NLTK** – Natural Language Processing toolkit.
+- **WordNet** – Lexical database used for lemmatization.
+- **Jupyter Notebook** – Interactive environment for developing and demonstrating the project.
+
+
+
 
 ## Contributing
 

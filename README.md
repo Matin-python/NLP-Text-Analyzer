@@ -85,6 +85,18 @@ nltk.download('omw-1.4')
 These resources provide the tokenizer data, English POS-tagging model, stopword list, and lexical data required by the project.
 
 
+## How to Run
+
+Open the Jupyter Notebook:
+
+```bash
+jupyter notebook NLP-Text-Analyzer.ipynb
+```
+
+Run the notebook cells in order.
+
+You can modify the input text to analyze your own sentences or paragraphs.
+
 
 
 ## Contributing

@@ -46,6 +46,27 @@ The text analysis pipeline follows these steps:
 8. Generate text statistics and vocabulary richness.
 
 
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Matin-python/NLP-Text-Analyzer.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd NLP-Text-Analyzer
+```
+
+
+Install the required libraries:
+
+```bash
+pip install -r requirements.txt
+```
+
 
 ## Contributing
 

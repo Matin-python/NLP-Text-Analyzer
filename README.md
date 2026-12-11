@@ -68,6 +68,25 @@ pip install -r requirements.txt
 ```
 
 
+## Required NLTK Resources
+
+The project uses several NLTK datasets. Download them before running the notebook:
+
+```python
+import nltk
+
+nltk.download('punkt_tab')
+nltk.download('averaged_perceptron_tagger_eng')
+nltk.download('stopwords')
+nltk.download('wordnet')
+nltk.download('omw-1.4')
+```
+
+These resources provide the tokenizer data, English POS-tagging model, stopword list, and lexical data required by the project.
+
+
+
+
 ## Contributing
 
 Contributions are welcome.

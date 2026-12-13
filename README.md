@@ -130,6 +130,15 @@ NLP-Text-Analyzer/
 ```
 
 
+## Requirements
+
+The project requires the following Python libraries:
+
+```text
+nltk
+```
+
+
 ## Contributing
 
 Contributions are welcome.

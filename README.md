@@ -98,6 +98,26 @@ Run the notebook cells in order.
 You can modify the input text to analyze your own sentences or paragraphs.
 
 
+## Example
+
+Input text:
+
+```text
+Hi, my name is Mohammad Reza. I'm learning Python to improve myself.
+Natural Language Processing is an interesting field of artificial intelligence.
+```
+
+Example tokenization output:
+
+```python
+[
+    'Hi', ',', 'my', 'name', 'is', 'Mohammad', 'Reza', '.',
+    'I', "'m", 'learning', 'Python', 'to', 'improve', 'myself', '.'
+]
+```
+
+The project then performs additional analysis, including stopword removal, POS tagging, stemming, lemmatization, and word frequency calculation.
+
 
 ## Contributing
 

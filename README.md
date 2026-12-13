@@ -119,6 +119,17 @@ Example tokenization output:
 The project then performs additional analysis, including stopword removal, POS tagging, stemming, lemmatization, and word frequency calculation.
 
 
+## Project Structure
+
+```text
+NLP-Text-Analyzer/
+│
+├── NLP-Text-Analyzer.ipynb
+├── README.md
+└── requirements.txt
+```
+
+
 ## Contributing
 
 Contributions are welcome.

@@ -139,6 +139,17 @@ nltk
 ```
 
 
+## Limitations
+
+- The current implementation focuses on English text.
+- POS tagging and lemmatization depend on the accuracy of NLTK's pretrained resources.
+- Stemming may produce words that are not valid dictionary entries.
+- Stopword removal may remove words that are important in some contexts.
+- Vocabulary richness can be affected by text length and preprocessing choices.
+- The project currently analyzes text provided directly in the notebook.
+
+
+
 ## Contributing
 
 Contributions are welcome.

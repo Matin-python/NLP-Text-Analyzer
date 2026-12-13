@@ -149,6 +149,18 @@ nltk
 - The project currently analyzes text provided directly in the notebook.
 
 
+## Future Improvements
+
+Potential improvements include:
+
+- Named Entity Recognition (NER).
+- Sentiment analysis.
+- Word frequency visualization.
+- Support for loading text from files.
+- Text summarization.
+- Support for additional languages.
+- A simple graphical user interface.
+
 
 ## Contributing
 
